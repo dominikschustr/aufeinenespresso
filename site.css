@@ -17,8 +17,8 @@ img{display:block;max-width:100%;height:auto}a{color:inherit;text-decoration:non
 h1,h2,h3{line-height:1.12;text-wrap:balance}
 h1,h2,.gaeste a,.riese,.marke{font-weight:900;font-stretch:72%;text-transform:uppercase;line-height:.98;letter-spacing:0;word-spacing:.09em}
 h1{font-size:var(--d1)}h2{font-size:var(--d2)}.gross{text-align:center}
-h3,.kapitel h2,.gaeste h2,.recht h2,.themen,.team figcaption,.presse strong,.happen strong,.drei li,.lesen blockquote p{font-weight:700;font-stretch:100%;text-transform:none;line-height:1.22;letter-spacing:-.015em;word-spacing:0}
-.kapitel h2,.gaeste h2,.recht h2,.team figcaption,.presse strong,.drei li,.bisher>h3{font-size:var(--t2)}
+h3,.gaeste h2,.recht h2,.themen,.team figcaption,.presse strong,.happen strong,.drei li,.lesen blockquote p{font-weight:700;font-stretch:100%;text-transform:none;line-height:1.22;letter-spacing:-.015em;word-spacing:0}
+.gaeste h2,.recht h2,.team figcaption,.presse strong,.drei li,.bisher>h3{font-size:var(--t2)}
 .togo p,.wir p,.text2 p,.team>p,.lesen p,.bisher-zeile p{font-size:var(--lead);line-height:1.6}
 
 .kopf{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;height:78px;padding-inline:clamp(18px,2.6vw,38px);background:#fff;border-bottom:1px solid var(--linie)}
@@ -76,9 +76,8 @@ h3 i{font-style:normal;font-weight:400}
 
 .titelblock{padding-block:clamp(56px,7vw,104px) clamp(34px,4vw,60px)}.titelblock .knopf{margin-top:34px}
 .folge{display:grid;grid-template-columns:1fr 1fr;gap:clamp(26px,4vw,62px);align-items:center;padding-block:clamp(26px,3.6vw,54px)}.folge h1{font-size:var(--d1s);margin:20px 0 16px;overflow-wrap:break-word}.folge .zeile{flex-wrap:wrap}.rolle{font-size:var(--t2);line-height:1.4}.tun{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:center;margin-top:32px}
-.lesen{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(36px,6vw,100px);padding-block:40px 90px;align-items:start}.lesen.ohne{grid-template-columns:minmax(0,900px)}.lesen p{margin-top:20px;max-width:40em}
+.lesen{padding-block:40px 90px}.lesen>div{max-width:900px}.lesen p{margin-top:20px;max-width:40em}
 .themen{list-style:none;padding:0 0 14px;font-size:var(--t1)}.themen li{padding-block:14px;border-bottom:1px solid var(--linie)}
-.kapitel{background:#f1f1f4;border-radius:var(--r);padding:28px}.kapitel h2{margin-bottom:12px}.kapitel ol{list-style:none;padding:0}.kap{display:flex;gap:16px;width:100%;text-align:left;background:none;border:0;padding:8px 0;line-height:1.35}.kap span{min-width:44px;font-weight:700;color:var(--blau);font-variant-numeric:tabular-nums}.kap:hover{color:var(--blau)}
 .weitere{padding-bottom:110px}.weitere .raster{margin-top:48px}
 .text2{display:grid;grid-template-columns:1fr 1.5fr;gap:clamp(24px,5vw,80px);padding-block:clamp(60px,7vw,100px)}.text2 p{margin-bottom:20px;max-width:36em}
 .text2 h2+p{margin-top:20px}.breit{max-height:78vh;object-fit:cover}.team{text-align:center}.team>p{max-width:36em;margin:18px auto 40px}.team>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.team img{border-radius:var(--r);width:100%;aspect-ratio:4/3;object-fit:cover}.team figcaption{margin-top:14px;text-align:left}
@@ -93,7 +92,7 @@ h3 i{font-style:normal;font-weight:400}
 @media(max-width:860px){
 .marke{font-size:clamp(20px,6.2vw,26px);gap:10px}.marke img{width:42px;height:42px}.logo{float:none;margin:0 0 28px}
 .burger{display:block}.kopf nav{display:none;position:fixed;inset:78px 0 0;background:#fff;color:var(--ink);flex-direction:column;align-items:flex-start;gap:20px;padding:34px 18px;font-size:44px;font-weight:900;font-stretch:72%;line-height:1}.offen .kopf nav{display:flex}.offen{overflow:hidden}.kopf nav .icons{margin-top:20px;gap:24px}.kopf nav svg{width:30px;height:30px}
-.neu-zeile,.togo-kopf,.wir,.folge,.lesen,.lesen.ohne,.text2{grid-template-columns:minmax(0,1fr)}.togo-kopf{gap:18px}.spalten{grid-template-columns:repeat(2,minmax(0,1fr))}.spalten>:nth-child(3){grid-column:1/-1;order:9}
+.neu-zeile,.togo-kopf,.wir,.folge,.text2{grid-template-columns:minmax(0,1fr)}.togo-kopf{gap:18px}.spalten{grid-template-columns:repeat(2,minmax(0,1fr))}.spalten>:nth-child(3){grid-column:1/-1;order:9}
 .hero{height:auto;min-height:0;padding-top:78px;display:block}.hero img{position:static;height:auto;aspect-ratio:5/4;-webkit-mask:linear-gradient(#000 72%,#0000);mask:linear-gradient(#000 72%,#0000)}.hero::after{display:none}.hero h1{font-size:clamp(42px,13.4vw,100px);margin:-26px auto 0;padding-bottom:48px}
 .breit{aspect-ratio:4/3}.player{flex-direction:column;align-items:stretch;gap:12px;padding:14px 18px}.p-ok{flex-direction:column;align-items:stretch;gap:12px}.p-ok .knopf{justify-content:center}.player audio{flex:none;width:100%}.p-zu{top:6px;translate:none}}
 @media(max-width:640px){.raster,.team>div{grid-template-columns:minmax(0,1fr)}.weitere .karte:nth-child(3){display:block}}
